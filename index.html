@@ -3,141 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VintageFood</title>
+    <title>Vintage Food - Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-     <header>
+    <header class="header">
         <div class="container">
-            <nav>
-                <div class="menu">
-                    <div class="menu_logo">
-                        <a href="">
-                            <img class="logo" src="/img/logo.png" alt="">
-                        </a>
-                    </div>
-                    <div class="menu_list">
-                        <div class="menu_item">
-                            <a href="" class="menu_link">Главная</a>
-                        </div>
-                        <div class="menu_item">
-                            <a href="" class="menu_link">Акции</a>
-                        </div>
-                        <div class="menu_item">
-                            <a href="" class="menu_link">О нас</a>
-                        </div>
-                        <button class="menu_button">
-                            <img src="img/backet.svg" alt="" class="menu_button_img">
-                        </button>
-                    </div>
-                </div>
-            </nav>
-            <div class="header_inner">
-                <div class="hero_list">
-                    <h1 class="hero_title">
-                        Быстрая доставка для вас
-                    </h1>
-                    <p class="hero_text">Сделай первый заказ и получи скидку 50%</p>
-                    <button class="hero_button">Заказать</button>
-                </div>
-                <div class="hero_img">
-                    <img src="img/burger.jpg" alt="" class="img_burger">
-                </div>
-            </div>
-
-        </div>
-     </header>
-     <main>
-        <h2 class="main_menu_title">
-            <div class="main_menu_list">
-                <ul class="main_menu_items">
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_burger.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Бургеры</h3>
-                        </a>
-                    </li>
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_kithen.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Блюда из курицы</h3>
-                        </a>
-                    </li>
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_hot.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Горячие блюда</h3>
-                        </a>
-                    </li>
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_snak.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Закуски</h3>
-                        </a>
-                    </li>
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_salat.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Салаты</h3>
-                        </a>
-                    </li>
-                    <li class="main_menu_item">
-                        <a href="" class="main_menu_link">
-                            <img src="img/menu_decert.png" alt="" class="main_img">
-                        </a>
-                        <a href="" class="main_menu_link">
-                            <h3 class="main_title">Десерты</h3>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </h2>
-     </main>
-     <footer>
-        <div class="container">
-            <div class="footer_copyright">
-                <ul class="footer_list">
-                    <li class="footer_item">
-                        <a href="" class="footer_link">Программа лояльности</a>
-                    </li>
-                    <li class="footer_item">
-                        <a href="" class="footer_link">Политика конфиденциальности</a>
-                    </li>
-                    <li class="footer_item">
-                        <a href="" class="footer_link">Договор оферты</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer_text">
-                <p class="footer_text">ООО «Vintage Food»</p>
-                <p class="footer_text">© Все права защищены</p>
-            </div>
-            <div class="footer_social">
-                <ul class="footer_social_list">
-                    <li class="social_item">
-                        <a href="#">
-                            <img src="img/Telegram.svg" alt="">
-                        </a>
-                    </li>
-                    <li class="social_item">
-                        <a href="#">
-                            <img src="img/vk.svg" alt="">
-                        </a>
-                    </li>
-                </ul>
+            <div class="header-content">
+                <a href="#" class="logo">VF <span>Vintage Food</span></a>
+                <nav class="nav">
+                    <a href="#" class="nav-active">Главная</a>
+                    <a href="#">Акции</a>
+                    <a href="#">О нас</a>
+                </nav>
+                <button class="mobile-menu-btn">☰</button>
             </div>
         </div>
-     </footer>
-
+    </header>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Быстрая доставка для Вас</h1>
+                    <p>Сделай первый заказ и получи скидку 50% на всю еду из нашего меню</p>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+                <div class="hero-image">
+                    <img src="img/burger.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="menu-categories">
+        <div class="container">
+            <h2 class="section-title">Меню</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <h3>Бургеры</h3>
+                    <img src="img/menu_burger.png" alt="">
+                </div>
+                <div class="category-card">
+                    <h3>Блюда из курицы</h3>
+                    <img src="img/menu_kithen.png" alt="">
+                </div>
+                <div class="category-card">
+                    <h3>Горячие блюда</h3>
+                    <img src="img/menu_hot.png" alt="">
+                </div>
+                <div class="category-card">
+                    <h3>Закуски</h3>
+                    <img src="img/menu_snak.png" alt="">
+                </div>
+                <div class="category-card">
+                    <h3>Салаты</h3>
+                    <img src="img/menu_salat.png" alt="">
+                </div>
+                <div class="category-card">
+                    <h3>Десерты</h3>
+                    <img src="img/menu_decert.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">VF Vintage Food</div>
+                    <p>Качественная еда с доставкой на дом. Наслаждайтесь вкусом в каждом блюде!</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">Программа лояльности</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Договор оферты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li>ООО «Vintage Food»</li>
+                        <li>г. Москва, ул. Бургерная, 123</li>
+                        <li>+7 (495) 777-77-77</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Все права защищены богом бургеров</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
